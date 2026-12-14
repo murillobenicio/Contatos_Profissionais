@@ -1,50 +1,26 @@
-# Welcome to your Expo app 👋
+# Egg Social
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Cartão de apresentação mobile desenvolvido na Etec Professor Milton Gazzetti. Reúne uma apresentação pessoal e atalhos para canais de contato.
 
-## Get started
+## Funcionalidades
 
-1. Install dependencies
+- Apresentação do autor em uma tela de perfil.
+- Navegação por abas entre apresentação e contatos.
+- Abertura de canais externos, como LinkedIn, e-mail e telefone, pelo aplicativo correspondente.
 
-   ```bash
-   npm install
-   ```
+## Tecnologias
 
-2. Start the app
+TypeScript, React Native, Expo SDK 51 e Expo Router.
 
-   ```bash
-    npx expo start
-   ```
+## Como executar
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+Com Node.js e npm instalados, execute:
 
 ```bash
-npm run reset-project
+git clone https://github.com/murillobenicio/Contatos_Profissionais.git
+cd Contatos_Profissionais
+npm ci
+npm start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Abra o projeto em um dispositivo ou emulador compatível com Expo SDK 51. Os atalhos de telefone e e-mail dependem dos aplicativos instalados.
